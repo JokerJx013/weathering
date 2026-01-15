@@ -38,7 +38,7 @@ This project demonstrates fetching and displaying live weather data, clean UI de
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/JokerJx013/weathering.git
+git clone https://github.com/AliSafwatMVP/weathering.git
 ```
 
 2. Install dependencies
